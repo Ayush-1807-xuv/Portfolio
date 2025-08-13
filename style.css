@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: rgb(0, 0, 33);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 65px;
+    background-color: rgb(5, 5, 49);
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    list-style-type: none;
+    margin: 0 28px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover {
+    color: rgb(135, 135, 229);
+    text-decoration: underline;
+}
+main hr {
+    border: 0;
+    background : #9c97f1;
+    height: 1.2px;
+    margin: 65px 90px;
+}
+.left {
+    font-size: 1.5rem;
+}
+.firstSection {
+    display: flex;
+    justify-content: space-around;
+    margin: 70px 0;
+    align-items: center;
+}
+.leftSection {
+    background-color: rgb(0, 0, 33);
+    font-size: 3rem;
+}
+.leftSection .btn {
+    padding: 13px;
+    background: #1e2167;
+    color: white;
+    border: 3px solid white;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.leftSection .btn:hover {
+    color: rgb(184, 184, 220);
+    text-decoration: underline;
+}
+
+.firstSection > div {
+    width: 25%;
+}
+.rightSection img {
+    width: 500px;
+    height: 500px;
+}
+.rightSection {
+    padding-right: 10%;
+    padding-top: 2%;
+}
+.span{
+    color: rgb(154, 86, 218);
+}
+.text-grey {
+    color: gray;
+    font-size: 1rem;
+}
+#element{
+    color: rgb(107, 107, 214);
+}
+.secondSection {
+   max-width: 80vw;
+   margin: auto;
+   height: 80vh;
+}
+.secondSection h1{
+    font-size : 1.8rem;
+}
+.secondSection .box {
+    background-color: white; 
+    width: 80vw;
+    margin: 56px 0;
+    height: 2px;
+    display: flex; 
+}
+.secondSection .Vertical {
+    height: 55px;
+    width: 1px;
+    background-color: white;
+    margin: 0 140px;
+}
+.imge-top {
+    width: 23px;
+    position: relative;
+    top: -32px;
+    left: -9px;
+}
+.vertical-title {
+    position: relative;
+    top: 40px;
+    width: 150px;
+    left: -40px;
+}
+.vertical-desc {
+    position: relative;
+    top: 45px;
+    color: gray;
+    width: 150px;
+    font-size: 9px;
+    left: -40px;
+}
+footer {
+    background-color: #0e0e25;
+    height: 233px;
+}
+.footer {
+    display: flex;
+    padding: 23px 122px;
+    justify-content: space-evenly;
+}
+.footer ul {
+    list-style: none;
+}
+.footer > div {
+    width : 123px;
+}
+.footer-third {
+    text-align: center;
+    color: gray;
+    padding: 12px 0;
+}
